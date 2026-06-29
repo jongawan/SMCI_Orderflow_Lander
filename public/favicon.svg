@@ -1,0 +1,7 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="180" height="180" rx="36" fill="#080705"/>
+<rect x="3" y="3" width="174" height="174" rx="33" stroke="#FFB627" stroke-width="3" stroke-opacity="0.35"/>
+<text x="90" y="72" text-anchor="middle" fill="#FFB627" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="36" letter-spacing="3">SMCI</text>
+<line x1="40" y1="88" x2="140" y2="88" stroke="#FFB627" stroke-width="1.5" stroke-opacity="0.3"/>
+<text x="90" y="78" text-anchor="middle" fill="white" font-family="Inter,Arial,sans-serif" font-weight="300" font-size="13" letter-spacing="2" dy="42">× WMT</text>
+</svg>
